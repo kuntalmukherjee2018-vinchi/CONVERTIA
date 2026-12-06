@@ -20,7 +20,8 @@ jobs:
           packages: |
             platform-tools
             platforms;android-35
-            build-tools;35.0.0\n      - name: Install dependencies
+            build-tools;35.0.0
+      - name: Install dependencies
         run: npm install
       - name: Build web assets
         run: npm run build
